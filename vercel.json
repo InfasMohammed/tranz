@@ -1,0 +1,19 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/t", "destination": "https://app.tranz.aitionlabs.com/t/", "permanent": true },
+    { "source": "/t/:path*", "destination": "https://app.tranz.aitionlabs.com/t/:path*", "permanent": true },
+    { "source": "/login", "destination": "https://app.tranz.aitionlabs.com/", "permanent": false },
+    { "source": "/driver", "destination": "https://app.tranz.aitionlabs.com/driver", "permanent": false },
+    { "source": "/driver/:path*", "destination": "https://app.tranz.aitionlabs.com/driver/:path*", "permanent": false }
+  ],
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] },
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+      { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+    ] }
+  ]
+}

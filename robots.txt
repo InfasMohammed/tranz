@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tranz.aitionlabs.com/sitemap.xml

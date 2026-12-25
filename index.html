@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tranZ · Software for chauffeur and limousine companies in the UAE</title>
+<meta name="description" content="tranZ runs your chauffeur company: bookings, AI dispatch, live driver tracking, automatic flight checks, WhatsApp updates and UAE VAT invoices in one app.">
+<link rel="canonical" href="https://tranz.aitionlabs.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://tranz.aitionlabs.com/">
+<meta property="og:title" content="tranZ · Every ride. Perfectly run."><meta property="og:description" content="Bookings, AI dispatch, live tracking, flight checks and VAT invoices for chauffeur and limousine companies.">
+<meta property="og:image" content="https://tranz.aitionlabs.com/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F7F8FB">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B1020;--muted:#4A5568;--soft:#5A6480;--teal:#0A8F82;--mint:#DCF5F1;--mint2:#BFEBE4;--bg:#F7F8FB;--line:#E2E7F0;--gold:#B8892E;--blue:#3D5AFE}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3,.logo{font-family:'Space Grotesk',sans-serif;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.dots{background:radial-gradient(circle at 96% 4%,rgba(94,234,212,.32),transparent 420px),radial-gradient(circle at 0% 60%,rgba(61,90,254,.10),transparent 480px),radial-gradient(circle at 100% 100%,rgba(232,199,126,.26),transparent 420px),radial-gradient(rgba(11,16,32,.07) 1.5px,transparent 1.5px) 0 0/30px 30px,var(--bg)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.logo{font-size:34px;font-weight:700;letter-spacing:-1.5px}.logo span{color:var(--teal)}
+.links{display:flex;gap:34px;font-size:15px;font-weight:500;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid transparent;white-space:nowrap}
+.btn.p{background:var(--teal);color:#fff}.btn.s{border-color:var(--line);background:#fff;color:var(--ink)}
+.hero{position:relative;overflow:hidden;padding:40px 0 110px}
+.bigz{position:absolute;right:-60px;top:-120px;font:700 760px/1 'Space Grotesk';color:rgba(10,143,130,.06);pointer-events:none}
+.hgrid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;position:relative}
+.eye{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;letter-spacing:.22em;color:var(--teal)}.eye i{width:9px;height:9px;border-radius:50%;background:var(--teal)}
+.hero h1{font-size:92px;line-height:.95;letter-spacing:-4px;margin:22px 0 24px}.hero h1 span{color:var(--teal)}
+.lead{font-size:21px;line-height:1.5;color:var(--muted);margin:0 0 32px;max-width:540px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--line);font-size:15px;font-weight:600;color:var(--ink)}
+.visual{position:relative;height:560px}
+.frame{position:absolute;inset:30px 10px 40px 40px}
+.frame .back{position:absolute;left:24px;top:24px;right:-24px;bottom:-24px;border-radius:36px;background:var(--mint);border:2px solid var(--mint2)}
+.frame .ph{position:absolute;inset:0;border-radius:36px;overflow:hidden;border:1.5px solid var(--line);box-shadow:0 30px 70px rgba(11,16,32,.18)}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.note{position:absolute;display:flex;align-items:center;gap:14px;padding:14px 20px 14px 14px;border-radius:20px;background:rgba(255,255,255,.96);border:1.5px solid var(--line);box-shadow:0 18px 40px rgba(11,16,32,.14)}
+.note.dark{background:rgba(11,16,32,.86);color:#fff;border-color:rgba(255,255,255,.15)}
+.note .i{width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.note b{display:block;font-size:16px}.note small{font-size:14px;color:var(--soft)}.note.dark small{color:rgba(255,255,255,.7)}
+.route{position:absolute;left:-40px;top:10px;width:260px;height:180px}
+section{padding:110px 0}
+.kick{font-size:14px;font-weight:600;letter-spacing:.22em;color:var(--teal)}
+.h2{font-size:60px;line-height:1;letter-spacing:-2.5px;margin:16px 0 18px}.h2 span{color:var(--teal)}
+.sub{font-size:19px;line-height:1.5;color:var(--muted);max-width:620px;margin:0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px}
+.tc{background:#fff;border:2px solid var(--line);border-radius:28px;padding:30px;box-shadow:0 14px 34px rgba(11,16,32,.05)}
+.ic{width:56px;height:56px;border-radius:17px;background:var(--mint);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.tc b{display:block;font-size:24px;letter-spacing:-.5px;margin-bottom:8px;font-family:'Space Grotesk'}.tc p{margin:0;font-size:17px;line-height:1.5;color:var(--soft)}
+.white{background:#fff}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.ticks{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:16px}
+.ticks li{display:flex;gap:14px;font-size:18px;line-height:1.45;color:var(--muted)}.ticks li b{color:var(--ink)}
+.ticks svg{flex-shrink:0;margin-top:2px}
+.stage{position:relative;height:520px;border-radius:36px;background:var(--bg);border:1.5px solid var(--line);overflow:hidden}
+.stage .dotsin{position:absolute;inset:0;background:radial-gradient(rgba(11,16,32,.07) 1.5px,transparent 1.5px) 0 0/26px 26px}
+.msg{position:absolute;left:36px;top:46px;width:300px;background:#fff;border-radius:20px 20px 20px 6px;padding:16px 18px;box-shadow:0 16px 36px rgba(11,16,32,.12);font-size:15px;line-height:1.45}
+.msg u{color:var(--teal);text-decoration:none;font-weight:600}
+.msg small{display:block;color:var(--soft);font-size:12px;margin-top:8px}
+.tp{position:absolute;right:40px;bottom:-30px;width:270px;border-radius:34px 34px 0 0;background:var(--ink);padding:10px 10px 0}
+.tp .sc{background:#fff;border-radius:26px 26px 0 0;overflow:hidden}
+.tp .mp{height:190px;background:#E9EFF3;position:relative;background-image:linear-gradient(90deg,#fff 6px,transparent 6px),linear-gradient(#fff 6px,transparent 6px);background-size:64px 56px}
+.tp .mp svg{position:absolute;inset:0}
+.tp .sh{padding:16px 18px 40px}.tp .lv{font-size:12px;font-weight:600;color:var(--teal)}
+.tp h4{font:700 24px 'Space Grotesk';margin:4px 0 2px;letter-spacing:-.5px}.tp small{color:var(--soft);font-size:13px}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:52px;border-top:1.5px solid var(--line)}
+.f{padding:30px 26px 30px 0;border-bottom:1.5px solid var(--line)}
+.f svg{margin-bottom:14px}.f b{display:block;font-size:19px;margin-bottom:6px}.f p{margin:0;color:var(--soft);font-size:16px;line-height:1.45;max-width:240px}
+.final{position:relative;border-radius:40px;overflow:hidden;min-height:420px;display:flex;align-items:flex-end;color:#fff}
+.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.final .sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,8,16,.92) 0%,rgba(5,8,16,.7) 45%,rgba(5,8,16,.15) 100%)}
+.final .in{position:relative;padding:60px;max-width:640px}
+.final h2{font-size:64px;line-height:.98;letter-spacing:-2.5px;margin:0 0 16px}.final h2 span{color:#5EEAD4}
+.final p{font-size:19px;color:rgba(255,255,255,.8);margin:0 0 28px}
+.final .btn.p{background:#5EEAD4;color:var(--ink);font-size:18px;padding:18px 30px}
+footer{padding:44px 0 50px;color:var(--soft);font-size:15px}footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+@media(max-width:800px){ .route{display:none}
+ .links,.navs{display:none}nav .wrap{height:70px}.logo{font-size:28px}
+ .hero{padding:16px 0 70px}.hgrid,.split{grid-template-columns:1fr;gap:40px}.hero h1{font-size:56px;letter-spacing:-2.5px}.lead{font-size:18px}
+ .bigz{font-size:460px;right:-90px;top:-40px}.visual{height:430px}.frame{inset:20px 24px 30px 0}.note{transform:scale(.9)}
+ section{padding:72px 0}.h2{font-size:40px;letter-spacing:-1.5px}.three{grid-template-columns:1fr}.feats{grid-template-columns:1fr 1fr}.f{padding:24px 14px 24px 0}
+ .stage{height:500px}.msg{left:20px;width:270px}.tp{right:24px;width:240px}
+ .final{min-height:520px;border-radius:28px}.final .sh{background:linear-gradient(180deg,rgba(5,8,16,.2) 0%,rgba(5,8,16,.92) 60%)}.final .in{padding:30px}.final h2{font-size:42px}
+}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 14px;border-radius:8px;z-index:10}.skip:focus{left:8px}
+a{color:inherit}.logo{text-decoration:none;color:var(--ink)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #3D5AFE;outline-offset:3px}
+.btn.p:hover{background:#077368}.btn.s:hover{border-color:#C9D1DF}
+.links a{text-decoration:none}.links a:hover{color:var(--ink)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:52px}
+.step{padding-top:22px;border-top:3px solid var(--teal)}.step em{font:700 16px 'Space Grotesk';font-style:normal;color:var(--teal)}
+.step b{display:block;font:700 26px 'Space Grotesk';letter-spacing:-.5px;margin:8px 0}.step p{margin:0;color:var(--soft);font-size:17px;line-height:1.5}
+.faqw{display:grid;grid-template-columns:1fr 1.4fr;gap:60px}
+.faq details{border-bottom:1.5px solid var(--line);padding:22px 0}.faq details:first-child{border-top:1.5px solid var(--line)}
+.faq summary{cursor:pointer;font-size:19px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--teal);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"–"}.faq p{margin:12px 0 0;color:var(--muted);font-size:17px;line-height:1.55}
+.fl{display:flex;gap:22px;flex-wrap:wrap}.fl a,footer a{text-decoration:none}.fl a:hover{color:var(--ink)}
+@media(max-width:800px){.steps,.faqw{grid-template-columns:1fr;gap:28px}.hero .btn{flex:1 1 auto;justify-content:center}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}section[id],div[id]{scroll-margin-top:20px}
+</style></head><body>
+<div class="dots">
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"><div class="wrap"><a class="logo" href="/" aria-label="tranZ home">tran<span>Z</span></a>
+<div class="links"><a href="#features">Features</a><a href="#tracking">Live tracking</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
+<div style="display:flex;gap:10px"><a class="btn s navs" href="https://app.tranz.aitionlabs.com">Log in</a><a class="btn p" href="https://wa.me/971525079960?text=Hi%2C%20I%27d%20like%20a%20free%20tranZ%20demo." target="_blank" rel="noopener">Book a demo</a></div></div></nav>
+<main id="main">
+<header class="hero"><div class="bigz" aria-hidden="true">Z</div><div class="wrap hgrid">
+<div>
+<div class="eye"><i></i>FOR CHAUFFEUR &amp; LIMOUSINE COMPANIES</div>
+<h1>Every ride.<br><span>Perfectly run.</span></h1>
+<p class="lead">tranZ AI tracks the flight, assigns the chauffeur and keeps your guest updated on WhatsApp, so the car is waiting before the wheels touch down.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn p" href="https://wa.me/971525079960?text=Hi%2C%20I%27d%20like%20a%20free%20tranZ%20demo." target="_blank" rel="noopener">Book a free demo →</a><a class="btn s" href="#how">How it works</a></div>
+<div class="chips"><span class="chip">Limousine</span><span class="chip">Chauffeur</span><span class="chip">Airport transfers</span><span class="chip">Corporate</span><span class="chip">Shuttle</span></div>
+</div>
+<div class="visual">
+<svg class="route" viewBox="0 0 260 180" aria-hidden="true"><path d="M20 30 C120 10 200 80 230 160" fill="none" stroke="#0A8F82" stroke-width="4" stroke-dasharray="4 13" stroke-linecap="round" opacity=".6"/><circle cx="20" cy="30" r="10" fill="#fff" stroke="#0A8F82" stroke-width="5"/></svg>
+<div class="frame"><div class="back"></div><div class="ph"><img src="/assets/chauffeur.jpg" alt="A chauffeur holds an umbrella at the open door of a black luxury car beside a private jet" width="1140" height="600" fetchpriority="high"></div></div>
+<div class="note dark" style="left:0;top:110px"><div class="i" style="background:var(--blue)"><svg width="24" height="24" viewBox="0 0 48 48" fill="#fff"><path d="M24 4 Q27 4 27 9 V19 L44 28 V32 L27 27 V37 L32 41 V44 L24 42 L16 44 V41 L21 37 V27 L4 32 V28 L21 19 V9 Q21 4 24 4 Z"/></svg></div><div><b>Flight EK 384 · Landed</b><small>8:24 PM · Terminal 3</small></div></div>
+<div class="note" style="right:-10px;bottom:70px"><div class="i" style="background:var(--teal)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 L10 17 L19 7.5"/></svg></div><div><b>Chauffeur waiting</b><small>Guest notified on WhatsApp</small></div></div>
+</div></div></header></div>
+
+<section id="why"><div class="wrap">
+<div class="kick">WHY TRANZ</div><h2 class="h2">Every arrival.<br><span>Perfectly handled.</span></h2>
+<p class="sub">No more missed flights, lost bookings or "where is my driver?" calls.</p>
+<div class="three">
+<div class="tc"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7 V12 L15.5 14"/></svg></div><b>Flights tracked</b><p>Every airport job is checked automatically. Delays and early landings are flagged before they become a problem.</p></div>
+<div class="tc"><div class="ic"><svg width="28" height="28" viewBox="0 0 100 100"><path d="M50 6 L60 40 L94 50 L60 60 L50 94 L40 60 L6 50 L40 40 Z" fill="#0A8F82"/></svg></div><b>AI dispatch</b><p>AI assigns the best chauffeur and car in seconds, or passes the job to a partner company.</p></div>
+<div class="tc"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2.2" stroke-linejoin="round"><path d="M4 19 L5.5 15 A8 8 0 1 1 9 19.5 Z"/></svg></div><b>WhatsApp updates</b><p>Your guest gets a private live link and watches the car arrive.</p></div>
+</div></div></section>
+
+<section class="white" id="tracking"><div class="wrap split">
+<div><div class="kick">LIVE TRACKING</div><h2 class="h2">Your guest sees<br><span>the car coming.</span></h2>
+<p class="sub">When the chauffeur taps "On my way", the guest gets a private link on WhatsApp. No app to download.</p>
+<ul class="ticks">
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 L10 17 L19 7.5"/></svg><span><b>Live map and arrival time</b>, updated every few seconds</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 L10 17 L19 7.5"/></svg><span><b>Chauffeur name, car and plate</b>, one tap to call</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 L10 17 L19 7.5"/></svg><span><b>Private</b>: the link stops working when the trip ends</span></li>
+</ul></div>
+<div class="stage"><div class="dotsin"></div>
+<div class="msg">Your chauffeur Ahmed is on the way in a BMW 7 Series (L10016). Track live: <u>app.tranz.aitionlabs.com/t/…</u><small>XYZ Limo · 4:24 PM</small></div>
+<div class="tp"><div class="sc"><div class="mp"><svg viewBox="0 0 250 190"><path d="M30 170 C80 150 90 90 140 80 S210 40 225 25" stroke="#0A8F82" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="140" cy="80" r="11" fill="#0A8F82" stroke="#fff" stroke-width="4"/><circle cx="225" cy="25" r="7" fill="#0B1020"/></svg></div>
+<div class="sh"><div class="lv">● On the way · updated just now</div><h4>Arriving in 5 min</h4><small>Ahmed · BMW 7 Series · L10016</small></div></div></div>
+</div></div></section>
+
+<section><div class="wrap">
+<div class="kick" id="features">EVERYTHING IN ONE PLACE</div><h2 class="h2">Built for how chauffeur<br>companies really work.</h2>
+<div class="feats">
+<div class="f"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2" stroke-linecap="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 9h6M9 13h6M9 17h4"/></svg><b>Bookings</b><p>Every job, customer and route in one list.</p></div>
+<div class="f"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2" stroke-linecap="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><b>Live map</b><p>See every chauffeur on the road.</p></div>
+<div class="f"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18h2"/></svg><b>Driver app</b><p>Jobs, check-in and trips on the phone.</p></div>
+<div class="f"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2" stroke-linecap="round"><path d="M5 16V11l2-5h10l2 5v5M3 16h18v3H3z"/></svg><b>Fleet care</b><p>Mileage, service dates and documents.</p></div>
+<div class="f"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2" stroke-linecap="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><b>VAT invoices</b><p>UAE tax invoices from finished trips.</p></div>
+<div class="f"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2" stroke-linecap="round"><path d="M17 20v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M21 20v-2a4 4 0 0 0-3-3.9"/></svg><b>Partners</b><p>Outsource jobs to partner companies.</p></div>
+<div class="f"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><b>Reports</b><p>Revenue, chauffeurs and customers.</p></div>
+<div class="f"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A8F82" stroke-width="2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><b>Secure</b><p>Each company sees only its own data.</p></div>
+</div></div></section>
+
+<section class="white" id="how"><div class="wrap">
+<div class="kick">HOW IT WORKS</div><h2 class="h2">From booking to invoice,<br><span>without the chaos.</span></h2>
+<div class="steps">
+<div class="step"><em>01</em><b>Book</b><p>Add the job with the flight number. tranZ starts watching the flight.</p></div>
+<div class="step"><em>02</em><b>Dispatch</b><p>AI picks the chauffeur and car, or you pass the job to a partner.</p></div>
+<div class="step"><em>03</em><b>Track</b><p>The chauffeur taps "On my way" and the guest gets the live link.</p></div>
+<div class="step"><em>04</em><b>Invoice</b><p>The trip closes and the UAE VAT invoice is ready to send.</p></div>
+</div></div></section>
+
+<section id="faq"><div class="wrap faqw">
+<div><div class="kick">FAQ</div><h2 class="h2">Questions,<br><span>answered.</span></h2><p class="sub">Anything else? Message us on WhatsApp.</p></div>
+<div class="faq">
+<details><summary>Who is tranZ for?</summary><p>Limousine, chauffeur, airport transfer and corporate transport companies, from 3 cars to large fleets.</p></details>
+<details><summary>Do my drivers need to install an app?</summary><p>They open tranZ on their phone and add it to the home screen. It works on Android and iPhone.</p></details>
+<details><summary>Do my passengers need an app?</summary><p>No. They get a private link on WhatsApp and see the car on a live map. The link stops working when the trip ends.</p></details>
+<details><summary>Are the invoices UAE VAT compliant?</summary><p>Yes. tranZ creates tax invoices with your TRN, 5% VAT and all the details the UAE requires.</p></details>
+<details><summary>Is my data safe?</summary><p>Each company only sees its own data, with separate logins for admins, managers and drivers.</p></details>
+<details><summary>How much does it cost?</summary><p>It depends on your fleet size. Message us for a free demo and a price that fits.</p></details>
+</div></div></section>
+
+<section style="padding-top:0" id="contact"><div class="wrap"><div class="final"><img src="/assets/chauffeur.jpg" alt="" loading="lazy" width="1140" height="600"><div class="sh"></div>
+<div class="in"><h2>Ready to run every ride<br><span>perfectly?</span></h2><p>Free demo with your own bookings. Message us and we'll set it up.</p><a class="btn p" href="https://wa.me/971525079960?text=Hi%2C%20I%27d%20like%20a%20free%20tranZ%20demo." target="_blank" rel="noopener">Chat with us on WhatsApp →</a></div></div></div></section>
+
+</main>
+<footer><div class="wrap"><div><span class="logo" style="font-size:24px">tran<span>Z</span></span>&nbsp;&nbsp;by <a href="https://aitionlabs.com">Aition Labs</a> · Dubai, UAE · © 2026</div><div class="fl"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:info@aitionlabs.com">info@aitionlabs.com</a><a href="https://app.tranz.aitionlabs.com">Log in</a></div></div></footer>
+</body></html>
