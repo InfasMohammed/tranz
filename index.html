@@ -73,7 +73,7 @@ section{padding:110px 0}
 .final h2{font-size:64px;line-height:.98;letter-spacing:-2.5px;margin:0 0 16px}.final h2 span{color:#5EEAD4}
 .final p{font-size:19px;color:rgba(255,255,255,.8);margin:0 0 28px}
 .final .btn.p{background:#5EEAD4;color:var(--ink);font-size:18px;padding:18px 30px}
-footer{padding:44px 0 50px;color:var(--soft);font-size:15px}footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+
 @media(max-width:800px){ .route{display:none}
  .links,.navs{display:none}nav .wrap{height:70px}.logo{font-size:28px}
  .hero{padding:16px 0 70px}.hgrid,.split{grid-template-columns:1fr;gap:40px}.hero h1{font-size:56px;letter-spacing:-2.5px}.lead{font-size:18px}
@@ -95,10 +95,23 @@ a{color:inherit}.logo{text-decoration:none;color:var(--ink)}
 .faq summary{cursor:pointer;font-size:19px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:20px}
 .faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--teal);font-size:24px;line-height:1}
 .faq details[open] summary::after{content:"–"}.faq p{margin:12px 0 0;color:var(--muted);font-size:17px;line-height:1.55}
-.fl{display:flex;gap:22px;flex-wrap:wrap}.fl a,footer a{text-decoration:none}.fl a:hover{color:var(--ink)}
+
 @media(max-width:800px){.steps,.faqw{grid-template-columns:1fr;gap:28px}.hero .btn{flex:1 1 auto;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 html{scroll-behavior:smooth}section[id],div[id]{scroll-margin-top:20px}
+.ft{background:var(--ink);color:#B9C2D6;padding:80px 0 34px;margin-top:40px;overflow:hidden}
+.ft-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:48px}
+.ft-logo{color:#fff;font-size:36px}.ft-logo span{color:#5EEAD4}
+.ft-brand p{font-size:16px;line-height:1.55;margin:16px 0 24px;max-width:340px}
+.ft .btn.p.ft-cta{background:#5EEAD4;color:var(--ink)}.ft .btn.p.ft-cta:hover{background:#99F6E4}
+.ft-col{display:flex;flex-direction:column;gap:12px}
+.ft-col h3{font:700 14px Inter;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin:6px 0 6px}
+.ft-col a,.ft-ic{color:#B9C2D6;text-decoration:none;font-size:16px}.ft-col a:hover{color:#5EEAD4}
+.ft-ic{display:flex;align-items:center;gap:10px}
+.ft-soc{display:flex;gap:10px;margin-top:6px}.ft-soc a{width:42px;height:42px;border-radius:12px;border:1.5px solid rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center}
+.ft-big{text-align:center;font:700 300px/1 'Space Grotesk';letter-spacing:-12px;color:rgba(255,255,255,.05);margin:50px 0 -40px;white-space:nowrap}.ft-big span{color:rgba(94,234,212,.12)}
+.ft-bot{position:relative;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid rgba(255,255,255,.12);padding-top:24px;font-size:14px;color:#8E99B3}
+@media(max-width:800px){.ft{padding:56px 0 28px}.ft-top{grid-template-columns:1fr 1fr;gap:36px}.ft-brand{grid-column:1/-1}.ft-col:last-child{grid-column:1/-1}.ft-big{font-size:120px;letter-spacing:-5px;margin:36px 0 -20px}}
 </style></head><body>
 <div class="dots">
 <a class="skip" href="#main">Skip to content</a>
@@ -181,5 +194,20 @@ html{scroll-behavior:smooth}section[id],div[id]{scroll-margin-top:20px}
 <div class="in"><h2>Ready to run every ride<br><span>perfectly?</span></h2><p>Free demo with your own bookings. Message us and we'll set it up.</p><a class="btn p" href="https://wa.me/971525079960?text=Hi%2C%20I%27d%20like%20a%20free%20tranZ%20demo." target="_blank" rel="noopener">Chat with us on WhatsApp →</a></div></div></div></section>
 
 </main>
-<footer><div class="wrap"><div><span class="logo" style="font-size:24px">tran<span>Z</span></span>&nbsp;&nbsp;by <a href="https://aitionlabs.com">Aition Labs</a> · Dubai, UAE · © 2026</div><div class="fl"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:info@aitionlabs.com">info@aitionlabs.com</a><a href="https://app.tranz.aitionlabs.com">Log in</a></div></div></footer>
+<footer class="ft"><div class="wrap">
+<div class="ft-top">
+<div class="ft-brand"><a class="logo ft-logo" href="/" aria-label="tranZ home">tran<span>Z</span></a>
+<p>Software for chauffeur and limousine companies. Bookings, AI dispatch, live tracking and VAT invoices in one place.</p>
+<a class="btn p ft-cta" href="https://wa.me/971525079960?text=Hi%2C%20I%27d%20like%20a%20free%20tranZ%20demo." target="_blank" rel="noopener">Book a free demo →</a></div>
+<nav class="ft-col" aria-label="Product"><h3>Product</h3><a href="#features">Features</a><a href="#tracking">Live tracking</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="https://app.tranz.aitionlabs.com">Log in</a></nav>
+<nav class="ft-col" aria-label="Company"><h3>Company</h3><a href="https://aitionlabs.com">Aition Labs</a><a href="https://aitionlabs.com/contact/">Contact</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a></nav>
+<div class="ft-col"><h3>Get in touch</h3>
+<a class="ft-ic" href="https://wa.me/971525079960?text=Hi%2C%20I%27d%20like%20a%20free%20tranZ%20demo." target="_blank" rel="noopener"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19l1.5-4A8 8 0 1 1 9 19.5z"/></svg>Chat on WhatsApp</a>
+<a class="ft-ic" href="mailto:info@aitionlabs.com"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>info@aitionlabs.com</a>
+<span class="ft-ic"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Dubai, UAE</span>
+<div class="ft-soc"><a href="https://www.instagram.com/aitionlabs.ae/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/inftest/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a></div>
+</div></div>
+<div class="ft-big" aria-hidden="true">tran<span>Z</span></div>
+<div class="ft-bot"><span>© 2026 tranZ by Aition Labs. All rights reserved.</span><span>Made in Dubai for chauffeur companies.</span></div>
+</div></footer>
 </body></html>
